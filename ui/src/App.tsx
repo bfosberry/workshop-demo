@@ -355,7 +355,7 @@ export default function App() {
       <footer className="shrink-0 border-t border-white/10 bg-[#0a0a0a]">
         <div className="mx-auto flex max-w-[960px] flex-wrap items-center justify-between gap-4 px-6 py-5 text-sm text-white/60">
           <span>
-            Built for CascadiaJS 2026 workshop on Render Workflows
+            Built for CascadiaJS 2026 workshop on Render Workflows (testing)
             <span className="ml-2 font-mono text-xs text-white/40">build {BUILD_ID}</span>
           </span>
           <div className="flex flex-wrap items-center gap-4">
