@@ -1,7 +1,7 @@
 import { Exa } from 'exa-js'
 import type { SearchResult } from '../../shared/types.js'
 import type { SearchSpec } from './queries.js'
-import {task } from '@renderinc/sdk/workflows'
+import { task } from '@renderinc/sdk/workflows'
 
 function getExa(): Exa {
   const key = process.env.EXA_API_KEY
@@ -52,4 +52,5 @@ export const searchOne = task(
       publishedDate: r.publishedDate,
     })),
   }
-})
+},
+)
