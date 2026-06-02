@@ -38,7 +38,7 @@ export async function research(
     searches.map(async (spec, index) => {
       onEvent({ type: 'search:running', index })
       try {
-        const started = await render.workflows.startTask(
+                const started = await render.workflows.startTask(
           `${serviceSlug}/searchOne`,
           [query, spec, index],
         )

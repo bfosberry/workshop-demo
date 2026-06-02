@@ -24,14 +24,14 @@ export const searchOne = task(
     name: 'searchOne',
     plan: 'starter',
     timeoutSeconds: 120,
-    retry: {maxRetries: 3, waitDurationMs: 1000, backoffScaling: 1.5}
+    retry: { maxRetries: 3, waitDurationMs: 1000, backoffScaling: 1.5 },
   },
- async function searchOne(
-  _topic: string,
-  spec: SearchSpec,
-  index: number
-): Promise<SearchResult> {
-  maybeFail(spec.query)
+  async function searchOne(
+    _topic: string,
+    spec: SearchSpec,
+    index: number,
+  ): Promise<SearchResult> {
+    maybeFail(spec.query)
 
   const response = await getExa().searchAndContents(spec.query, {
     text: { maxCharacters: 2000 },

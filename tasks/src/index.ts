@@ -1,1 +1,1 @@
-import {} from './search.js'
+import './search.js'
